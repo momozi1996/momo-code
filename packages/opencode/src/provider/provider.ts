@@ -684,6 +684,9 @@ export const PROVIDER_FACTORIES: Record<string, ProviderFactory> = {
     baseUrl: "https://api.perplexity.ai",
     defaultModel: "sonar-pro",
     timeout: 120_000,
+    headers: {
+      "X-Pplx-Integration": "momo-code",
+    },
   }),
 
   /**
